@@ -12,3 +12,8 @@ Studio konten faceless sejarah kuliner Nusantara 2D.
 6. **5 Prompt Google Flow (`05_prompt_flow/`)**: Buat 5 prompt Google Flow Omni Flash 1.2 (360p, 8 detik) dari gambar master.
 7. **Generate Video Manual (`07_video_flow/`)**: Generate klip video secara manual menggunakan prompt Flow.
 8. **Editing (`08_output_final/`)**: Gabungkan klip video, audio dubbing, dan subtitle menjadi video final.
+
+## Alur Harian
+
+Untuk menjalankan produksi episode harian secara konsisten (mode semi-otomatis, aman dari error 403, dengan standar hook 3 detik dan visual dramatis), ikuti SOP lengkap di [00_tema/PROMPT_HARIAN.md](00_tema/PROMPT_HARIAN.md).
+
