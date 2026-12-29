@@ -31,3 +31,22 @@ Gunakan prefix `YYYY-MM-DD_<slug>` untuk setiap episode:
 - `03_prompt_gambar/YYYY-MM-DD_<slug>_prompts_gambar.md`
 - `04_gambar_master/scene_1.png` s.d. `scene_5.png` *(jika tool image AI tersedia)*
 - `05_prompt_flow/YYYY-MM-DD_<slug>_prompts_flow.md`
+
+---
+
+## Aturan Hook 3 Detik (Wajib di Setiap Episode)
+
+Setiap episode wajib membuka dengan satu pola **hook 3 detik (8–14 kata)** sesuai kategori:
+- **Fakta Bumbu**: *"Bukan Asli Nusantara"* / *"Lebih Mahal dari Emas"*
+- **Sejarah Makanan**: *"Lahir dari Masa Sulit/Keraton"* / *"Satu Nama Banyak Versi"*
+- **Minuman Tradisional**: *"Rahasia Pelaut/Raja"* / *"Pahit Manis Penuh Rahasia"*
+- **Resep & Rahasia Dapur**: *"Tanpa Bahan Ini Hambar"* / *"Rahasia Sains Dapur"*
+- **Sejarah & Ekonomi Kuliner**: *"Pemicu Perebutan Dunia"* / *"Dari Kaki Lima ke Mendunia"*
+
+### Aturan Teknis Hook
+1. **Detik 0–3**: Kalimat hook langsung (tanpa sapaan atau kata *"Bayangkan"*).
+2. **Detik 3–8**: Jembatan konteks di Adegan 1 yang sama.
+3. **File `teks_dubbing.md`**: Wajib menandai kalimat hook di awal paragraf utuh.
+4. **Prompt Gambar Master Adegan 1**: Wajib visual hook (*extreme close-up*, kontras kuat, tekstur bumbu/makanan tajam).
+5. **Prompt Flow Adegan 1**: Wajib gerakan pembuka menarik (*push-in* halus/cepat, uap/percikan/api) lalu stabil.
+
