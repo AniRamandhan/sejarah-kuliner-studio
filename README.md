@@ -50,3 +50,16 @@ Setiap episode wajib membuka dengan satu pola **hook 3 detik (8–14 kata)** ses
 4. **Prompt Gambar Master Adegan 1**: Wajib visual hook (*extreme close-up*, kontras kuat, tekstur bumbu/makanan tajam).
 5. **Prompt Flow Adegan 1**: Wajib gerakan pembuka menarik (*push-in* halus/cepat, uap/percikan/api) lalu stabil.
 
+---
+
+## Aturan Visual & Video: Dramatis & Hidup (Anti-Slideshow)
+
+Setiap episode wajib menghindari kesan *slideshow* statis dengan memenuhi aturan berikut:
+
+1. **Aksi Manusia Wajib**: Setiap adegan harus memuat aktivitas manusia nyata (mengulek, memotong/membelah, menjual-beli, tawar-menawar, berdiskusi, memasak, menyajikan, atau makan bersama).
+2. **Dinamika Benda Wajib**: Benda dalam adegan harus bergerak dinamis (berputar, terbelah, terlempar, mengalir, atau berjatuhan).
+3. **Animasi Grafis 2D**: Sertakan elemen grafis 2D seperti panah melengkung, garis jalur, *badge* melingkar, partikel berputar, atau efek gerak komik (**tanpa teks atau angka**).
+4. **Negative Prompt Wajib di Setiap Prompt Flow**:
+   `no subtitles, no text, no letters, no watermark, no logo, no morphing, no flicker, no static slideshow`
+5. **Gambar Master Tidak Boleh Statis**: Wajib menampilkan pose aksi, tangan yang sedang bekerja, atau interaksi orang—bukan sekadar objek diam di atas meja.
+6. **Spesifikasi Google Flow**: Tetap gunakan **Google Flow Omni Flash 1.2**, resolusi **360p**, durasi **8 detik**, rasio **9:16**.
