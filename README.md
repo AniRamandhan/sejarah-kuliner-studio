@@ -5,10 +5,29 @@ Studio konten faceless sejarah kuliner Nusantara 2D.
 ## Alur Kerja Harian
 
 1. **Tema Otomatis (06.00 WIB)**: GitHub Actions menjalankan `scripts/update_tema_harian.py` setiap pukul 06.00 WIB untuk memilih tema hari ini dari `00_tema/kalender_100_tema.csv` dan menulisnya ke `00_tema/tema_hari_ini.md`.
-2. **Riset (`01_riset/`)**: Kumpulkan fakta sejarah dan detail bahan utama sesuai tema hari ini.
-3. **Naskah 5 Adegan (`02_naskah/`)**: Tulis naskah faceless 5 adegan dengan durasi total **< 50 detik**.
-4. **Dubbing (`06_audio_dubbing/`)**: Rekam atau generate audio narasi dari naskah.
-5. **5 Prompt Gambar (`03_prompt_gambar/` -> `04_gambar_master/`)**: Buat 5 prompt ilustrasi 2D dan simpan gambar master-nya.
-6. **5 Prompt Google Flow (`05_prompt_flow/`)**: Buat 5 prompt Google Flow Omni Flash 1.2 (360p, 8 detik) dari gambar master.
-7. **Generate Video Manual (`07_video_flow/`)**: Generate klip video secara manual menggunakan prompt Flow.
-8. **Editing (`08_output_final/`)**: Gabungkan klip video, audio dubbing, dan subtitle menjadi video final.
+2. **Produksi oleh Antigravity** *(berhenti di tahap prompt & aset visual)*:
+   - **Riset**: Kumpulkan fakta terverifikasi dan sumber.
+   - **Naskah**: Tulis naskah 5 adegan (< 50 detik).
+   - **Teks Dubbing Siap Salin**: Buat file teks bersih (tanpa format markdown rumit) berisi (a) teks utuh 1 paragraf untuk 1× generate dan (b) teks 5 adegan.
+   - **Prompt Gambar Master**: Buat 5 prompt gambar 9:16 (gaya 2D semi-realistic anime / golden hour).
+   - **Generate Gambar Master**: Generate `scene_1.png` s.d. `scene_5.png` (jika tool image AI tersedia).
+   - **Prompt Google Flow**: Buat 5 prompt Image-to-Video untuk **Google Flow Omni Flash 1.2** (360p, 8 detik, 9:16).
+   - **Git**: Commit ke branch baru, push ke `origin`, dan buat Pull Request ke `main`. **Berhenti di sini.**
+3. **Produksi Manual oleh Pemilik**:
+   - Salin teks dubbing dari `02_naskah/YYYY-MM-DD_<slug>_teks_dubbing.md`.
+   - Generate 1 audio utuh (`vo_full`) menggunakan TTS pilihan sendiri (misal Google TTS), lalu unggah ke `06_audio_dubbing/`.
+   - Generate 5 klip video di **Google Flow** berdasarkan gambar master & prompt Flow, lalu simpan ke `07_video_flow/`.
+   - Lakukan editing akhir dan upload dari `08_output_final/`.
+
+---
+
+## Standar Penamaan File Keluaran Tiap Episode
+
+Gunakan prefix `YYYY-MM-DD_<slug>` untuk setiap episode:
+
+- `01_riset/YYYY-MM-DD_<slug>_riset.md`
+- `02_naskah/YYYY-MM-DD_<slug>_naskah.md`
+- `02_naskah/YYYY-MM-DD_<slug>_teks_dubbing.md` *(WAJIB: berisi teks utuh 1 paragraf & teks 5 adegan, bersih tanpa markdown rumit)*
+- `03_prompt_gambar/YYYY-MM-DD_<slug>_prompts_gambar.md`
+- `04_gambar_master/scene_1.png` s.d. `scene_5.png` *(jika tool image AI tersedia)*
+- `05_prompt_flow/YYYY-MM-DD_<slug>_prompts_flow.md`
