@@ -16,11 +16,11 @@
 - 5 adegan, tiap adegan 7–8 detik, total 45–48 detik (<50 detik).
 - 110–125 kata narasi Bahasa Indonesia, hangat, informatif, sedikit humor.
 - HOOK 3 DETIK WAJIB di awal adegan 1 (8–14 kata pertama), langsung pattern interrupt. DILARANG diawali "Bayangkan...", sapaan, atau basa-basi.
-- Gaya visual: 2D semi-realistic anime / digital painterly, golden hour, vertikal 9:16.
-- Setiap adegan WAJIB memuat aksi manusia nyata: mengulek, memotong/membelah, menjual-beli, tawar-menawar, berdiskusi, memasak, menyajikan, makan bersama.
-- Dinamika benda wajib: berputar, terbelah, terlempar, mengalir, berjatuhan.
-- Animasi grafis 2D (tanpa teks): panah melengkung, garis jalur, badge melingkar, partikel berputar.
-- Negatif prompt WAJIB untuk semua prompt Flow: "no subtitles, no text, no letters, no watermark, no logo, no morphing, no flicker, no static slideshow".
+- Gaya visual: strict 2D cel-shaded anime / hand-drawn 2D animation (Ghibli/Makoto Shinkai food-anime style), garis tegas, warna flat/cel, golden hour, vertikal 9:16.
+- Wajib karakter anime 2D ekspresif melakukan aksi: mengulek, memotong/membelah, menjual-beli, tawar-menawar, berdiskusi, memasak, menyajikan, makan bersama. Dilarang manusia nyata, 3D, fotorealistis, live-action, atau CGI.
+- Dinamika benda alami: berputar, terbelah, terlempar, mengalir, berjatuhan. Drama dicapai lewat kamera (push-in, pan, orbit, tilt), cahaya, uap, api, percikan, debu.
+- DILARANG panah, lingkaran, badge, ikon, overlay grafis, teks, atau subtitle.
+- Setiap prompt gambar & Flow WAJIB diawali Positive Style Anchor dan diakhiri Negative Style Anchor dari `00_tema/STYLE_LOCK.md`.
 
 ## 3. OUTPUT FILE (prefix YYYY-MM-DD_<slug>)
 1. 01_riset/YYYY-MM-DD_<slug>_riset.md — minimal 5 fakta + sumber.
