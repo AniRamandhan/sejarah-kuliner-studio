@@ -1,21 +1,24 @@
-BAGIAN A: TEKS UTUH (1 PARAGRAF — SIAP SALIN KE TTS)
+# Teks Dubbing: Cabai Bukan Asli Nusantara
 
-[HOOK 3 DETIK] Cabai yang setiap hari kita ulek ternyata bukan asli Nusantara! Tanpa sambal, makan bakso atau ayam geprek pasti langsung terasa ada yang kurang. Jauh sebelum abad keenam belas, nenek moyang kita memakai lada, jahe, dan cabai jawa untuk rasa pedas. Belum ada cabai rawit di dapur! Lalu dari mana asalnya? Dari benua Amerika! Pelaut Portugis dan Spanyol membawanya melintasi samudra pada abad keenam belas hingga berlabuh di Nusantara. Kenapa langsung populer? Karena lada dulu mahal sekali buat ekspor, sedangkan cabai gampang tumbuh di halaman rumah. Solusi pedas yang ramah di kantong! Akhirnya, cabai bertemu terasi dan bawang di atas cobek, melahirkan ratusan sambal kebanggaan kita. Tamu dari jauh, tapi langsung jadi tuan rumah di lidah!
+## BAGIAN A — TEKS UTUH (1 Paragraf untuk TTS Manual)
 
+Sambal terasi favoritmu ternyata hasil jajahan kuliner dari benua Amerika! Sebelum abad keenam belas, dapur Nusantara sama sekali belum pernah melihat cabai merah menyala. Lalu, rasa pedasnya dari mana? Dulu nenek moyang kita mengulek cabya alias cabai jawa, rimpang jahe hangat, serta butiran lada impor dari India. Semua berubah drastis ketika kapal dagang Portugis membawa biji cabai Capsicum melintasi samudra luas menuju pelabuhan rempah ramai di Maluku dan Jawa. Warga lokal sempat menamainya godong sabrang, si tumbuhan asing, namun sekali diulek di cobek batu, sengatan pedasnya langsung menaklukkan lidah semua orang. Uniknya, namanya tetap meminjam kata cabya Jawa, sementara si tamu Amerika itu kini resmi menjadi nyawa rendang, rica, dan ratusan sambal Nusantara.
 
-BAGIAN B: TEKS 5 ADEGAN
+---
+
+## BAGIAN B — TEKS 5 ADEGAN
 
 Adegan 1:
-Cabai yang setiap hari kita ulek ternyata bukan asli Nusantara! Tanpa sambal, makan bakso atau ayam geprek pasti langsung terasa ada yang kurang.
+Sambal terasi favoritmu ternyata hasil jajahan kuliner dari benua Amerika! Sebelum abad keenam belas, dapur Nusantara sama sekali belum pernah melihat cabai merah menyala.
 
 Adegan 2:
-Jauh sebelum abad keenam belas, nenek moyang kita memakai lada, jahe, dan cabai jawa untuk rasa pedas. Belum ada cabai rawit di dapur!
+Lalu, rasa pedasnya dari mana? Dulu nenek moyang kita mengulek cabya alias cabai jawa, rimpang jahe hangat, serta butiran lada impor dari India.
 
 Adegan 3:
-Lalu dari mana asalnya? Dari benua Amerika! Pelaut Portugis dan Spanyol membawanya melintasi samudra pada abad keenam belas hingga berlabuh di Nusantara.
+Semua berubah drastis ketika kapal dagang Portugis membawa biji cabai Capsicum melintasi samudra luas menuju pelabuhan rempah ramai di Maluku dan Jawa.
 
 Adegan 4:
-Kenapa langsung populer? Karena lada dulu mahal sekali buat ekspor, sedangkan cabai gampang tumbuh di halaman rumah. Solusi pedas yang ramah di kantong!
+Warga lokal sempat menamainya godong sabrang, si tumbuhan asing, namun sekali diulek di cobek batu, sengatan pedasnya langsung menaklukkan lidah semua orang.
 
 Adegan 5:
-Akhirnya, cabai bertemu terasi dan bawang di atas cobek, melahirkan ratusan sambal kebanggaan kita. Tamu dari jauh, tapi langsung jadi tuan rumah di lidah!
+Uniknya, namanya tetap meminjam kata cabya Jawa, sementara si tamu Amerika itu kini resmi menjadi nyawa rendang, rica, dan ratusan sambal Nusantara.

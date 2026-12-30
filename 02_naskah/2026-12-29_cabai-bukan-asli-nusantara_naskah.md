@@ -1,35 +1,43 @@
-# Naskah Episode 2026-12-29: Cabai Bukan Asli Nusantara
+# Naskah Episode: Cabai Bukan Asli Nusantara
 
-- **Durasi Target**: 45–48 detik (< 50 detik)
-- **Jumlah Adegan**: 5 adegan (@ 7–8 detik)
-- **Total Kata Narasi**: 116 kata
-- **Gaya**: Bahasa Indonesia hangat, informatif, sedikit humor
-- **Pola Hook 3 Detik (Fakta Bumbu)**: *"Bukan Asli Nusantara"*
+- **Tanggal**: 2026-12-29
+- **Durasi Target**: 45–48 detik (5 adegan × 7–8 detik, < 50 detik)
+- **Format**: Vertikal 9:16, 2D semi-realistic anime / digital painterly, golden hour
+- **Total Kata Narasi**: 118 kata
 
 ---
 
-## Adegan 1 (00:00 – 00:08 | 8 detik)
-- **Detik 0–3 (Hook — 10 kata)**: Cabai yang setiap hari kita ulek ternyata bukan asli Nusantara!
-- **Detik 3–8 (Jembatan Konteks — 13 kata)**: Tanpa sambal, makan bakso atau ayam geprek pasti langsung terasa ada yang kurang.
-- **Arahan Visual**: *Extreme close-up* tangan juru masak mengulek cabai merah dan bawang di cobek batu, percikan minyak & biji cabai melayang, garis gerak komik 2D.
-- **Arahan SFX**: Suara ulekan batu menghantam cobek (*krek-ulek*), desis minyak panas tipis.
+## Adegan 1 — Hook 3 Detik (00:00–00:08)
+- **Narasi**:
+  Sambal terasi favoritmu ternyata hasil jajahan kuliner dari benua Amerika! Sebelum abad keenam belas, dapur Nusantara sama sekali belum pernah melihat cabai merah menyala.
+- **Visual (2D + Aksi Manusia + Dinamika)**:
+  Extreme close-up tangan seseorang mengulek cabai merah segar di atas cobek batu saat golden hour; potongan cabai merah terbelah dan terlempar pelan dengan percikan biji berputar di udara. Animasi grafis 2D tanpa teks: badge melingkar merah menyala dan panah melengkung menyorot cabai.
+- **SFX**: Suara ulekan batu berat (*krek-krek*) + desis dramatis (*whoosh*).
 
-## Adegan 2 (00:08 – 00:16 | 8 detik)
-- **Narasi (23 kata)**: Jauh sebelum abad keenam belas, nenek moyang kita memakai lada, jahe, dan cabai jawa untuk rasa pedas. Belum ada cabai rawit di dapur!
-- **Arahan Visual**: Ibu di dapur tradisional Jawa memotong jahe segar sementara lada hitam dan cabai jawa berjatuhan dari tampah ke panci tanah liat mengepul, garis jalur 2D mengalir.
-- **Arahan SFX**: Bunyi pisau memotong di talenan kayu, gemerisik rempah jatuh, api tungku kayu.
+## Adegan 2 — Era Pra-Cabai Nusantara (00:08–00:16)
+- **Narasi**:
+  Lalu, rasa pedasnya dari mana? Dulu nenek moyang kita mengulek cabya alias cabai jawa, rimpang jahe hangat, serta butiran lada impor dari India.
+- **Visual (2D + Aksi Manusia + Dinamika)**:
+  Juru masak Nusantara era klasik di dapur kayu tradisional memotong rimpang jahe dan mengulek cabai jawa kering serta butiran lada hitam. Potongan jahe terbelah dan butiran lada berjatuhan berputar ke dalam cobek. Animasi grafis 2D tanpa teks: garis jalur melengkung dan partikel rempah keemasan berputar.
+- **SFX**: Suara pisau memotong jahe di talenan kayu + gemerisik butiran lada.
 
-## Adegan 3 (00:16 – 00:24 | 8 detik)
-- **Narasi (23 kata)**: Lalu dari mana asalnya? Dari benua Amerika! Pelaut Portugis dan Spanyol membawanya melintasi samudra pada abad keenam belas hingga berlabuh di Nusantara.
-- **Arahan Visual**: Pelabuhan Nusantara abad ke-16, pelaut Portugis dan pedagang lokal tawar-menawar serta menyerahkan keranjang penuh cabai merah yang tumpah, panah melengkung 2D dari kapal ke dermaga.
-- **Arahan SFX**: Debur ombak pelabuhan, suara riuh tawar-menawar pasar dermaga, kayu kapal berderit.
+## Adegan 3 — Kedatangan Kapal Portugis (00:16–00:24)
+- **Narasi**:
+  Semua berubah drastis ketika kapal dagang Portugis membawa biji cabai Capsicum melintasi samudra luas menuju pelabuhan rempah ramai di Maluku dan Jawa.
+- **Visual (2D + Aksi Manusia + Dinamika)**:
+  Pelabuhan rempah Nusantara abad ke-16 saat senja keemasan: pedagang Portugis dan saudagar lokal berdiskusi serta tawar-menawar di dekat karung goni terbuka, sementara segenggam biji dan buah cabai merah mengalir jatuh ke keranjang anyaman. Animasi grafis 2D tanpa teks: panah melengkung jalur pelayaran di udara dan partikel berputar.
+- **SFX**: Debur ombak pelabuhan + riuh pasar rempah + lonceng kapal pelan.
 
-## Adegan 4 (00:24 – 00:32 | 8 detik)
-- **Narasi (23 kata)**: Kenapa langsung populer? Karena lada dulu mahal sekali buat ekspor, sedangkan cabai gampang tumbuh di halaman rumah. Solusi pedas yang ramah di kantong!
-- **Arahan Visual**: Penjual di pasar rempah memilah dan menuangkan cabai merah-hijau dari tampah ke keranjang pembeli yang berdiskusi, partikel debu emas dan *badge* melingkar 2D berputar.
-- **Arahan SFX**: Suara keranjang bambu beradu, hiruk-pikuk pasar tradisional yang hangat.
+## Adegan 4 — Dari Godong Sabrang ke Cobek Batu (00:24–00:32)
+- **Narasi**:
+  Warga lokal sempat menamainya godong sabrang, si tumbuhan asing, namun sekali diulek di cobek batu, sengatan pedasnya langsung menaklukkan lidah semua orang.
+- **Visual (2D + Aksi Manusia + Dinamika)**:
+  Penjual bumbu dan ibu-ibu di pasar tradisional membelah cabai merah lalu menguleknya bersama bawang dan terasi; uap pedas keemasan mengalir naik dan kelopak cabai terlempar berputar dinamis. Animasi grafis 2D tanpa teks: badge melingkar bersinar hangat dan garis gelombang energi di sekitar cobek.
+- **SFX**: Suara ulekan cepat + desis pedas renyah + tawa hangat warga pasar.
 
-## Adegan 5 (00:32 – 00:46 | 8 detik + penutup)
-- **Narasi (24 kata)**: Akhirnya, cabai bertemu terasi dan bawang di atas cobek, melahirkan ratusan sambal kebanggaan kita. Tamu dari jauh, tapi langsung jadi tuan rumah di lidah!
-- **Arahan Visual**: Keluarga/teman makan bersama di meja warung kayu, satu tangan menyendokkan sambal merah dari cobek ke mangkuk bakso mengepul, uap dan partikel rasa berputar 2D.
-- **Arahan SFX**: Suara sendok menyentuh mangkuk keramik, tawa hangat pelan, musik penutup akustik Nusantara.
+## Adegan 5 — Raja Sambal Nusantara (00:32–00:46)
+- **Narasi**:
+  Uniknya, namanya tetap meminjam kata cabya Jawa, sementara si tamu Amerika itu kini resmi menjadi nyawa rendang, rica, dan ratusan sambal Nusantara.
+- **Visual (2D + Aksi Manusia + Dinamika)**:
+  Keluarga Nusantara makan bersama di meja kayu hangat saat golden hour, menyajikan semangkuk rendang, ikan rica-rica, dan cobek sambal merah; tetesan minyak sambal berkilau mengalir dan daun jeruk berjatuhan pelan di atas hidangan. Animasi grafis 2D tanpa teks: panah melengkung dan partikel keemasan berputar membingkai hidangan.
+- **SFX**: Suara piring disajikan + musik penutup Nusantara yang hangat dan ceria.
