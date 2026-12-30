@@ -16,12 +16,11 @@
 - 5 adegan, tiap adegan 7–8 detik, total 45–48 detik (<50 detik).
 - 110–125 kata narasi Bahasa Indonesia, hangat, informatif, sedikit humor.
 - HOOK 3 DETIK WAJIB di awal adegan 1 (8–14 kata pertama), langsung pattern interrupt. DILARANG diawali "Bayangkan...", sapaan, atau basa-basi.
-- Gaya visual: 2D semi-realistic anime / digital painterly, golden hour, vertikal 9:16.
+- Gaya visual: WAJIB mengikuti 00_tema/STYLE_LOCK.md (strict 2D cel-shaded anime, hand-drawn 2D animation, karakter anime 2D ekspresif; DILARANG 3D/CGI/fotorealistis/manusia nyata/semi-realistic).
 - Setiap adegan WAJIB memuat aksi manusia nyata: mengulek, memotong/membelah, menjual-beli, tawar-menawar, berdiskusi, memasak, menyajikan, makan bersama.
 - Dinamika benda wajib: berputar, terbelah, terlempar, mengalir, berjatuhan.
 - Animasi grafis 2D (tanpa teks): panah melengkung, garis jalur, badge melingkar, partikel berputar.
-- Negatif prompt WAJIB untuk semua prompt Flow: "no subtitles, no text, no letters, no watermark, no logo, no morphing, no flicker, no static slideshow".
-
+- Negatif prompt WAJIB untuk semua prompt Flow: "no 3D render, no CGI, no photorealistic, no realistic human, no real skin texture, no live-action, no subtitles, no text, no letters, no arrows, no circles, no badges, no icons, no graphic overlays, no UI elements, no comic symbols, no watermark, no logo, no morphing, no flicker, no static slideshow".
 ## 3. OUTPUT FILE (prefix YYYY-MM-DD_<slug>)
 1. 01_riset/YYYY-MM-DD_<slug>_riset.md — minimal 5 fakta + sumber.
 2. 02_naskah/YYYY-MM-DD_<slug>_naskah.md — 5 adegan + hook 3 detik + arahan visual/SFX.
